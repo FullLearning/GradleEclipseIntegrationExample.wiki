@@ -8,16 +8,14 @@ import javax.servlet.http.HttpServletResponse;
 
 
 public class HelloAppEngine extends HttpServlet {
-        
-        static Logger log = Logger.getLogger(HelloAppEngine.class);
 
         @Override
         public void doGet(HttpServletRequest req, HttpServletResponse res) throws IOException {
                 
-                log.info("Hello James hello world");
+                System.out.println("Hello world");
                 PrintWriter writer = res.getWriter();
         
-                writer.println("Hello world James Mortensen!");
+                writer.println("Hello world!");
         }
 }
 ```
